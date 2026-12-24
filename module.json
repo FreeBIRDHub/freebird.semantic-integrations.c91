@@ -1,0 +1,76 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "rows_written": 22,
+      "semantic_type": "mapping_definition",
+      "sha256": "7a6c4c85c306e3721c940e5319bfc518c8dc193e46d5d18c3f19af2f3718a51f",
+      "source_file": "artefacts/smcubes_artefacts/mapping_definition.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv",
+      "rows_written": 22,
+      "semantic_type": "mapping_to_cube",
+      "sha256": "d75be071805924380343fd8d321ab325408e5ea6b2338a463288eea222aaa767",
+      "source_file": "artefacts/smcubes_artefacts/mapping_to_cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "rows_written": 16,
+      "semantic_type": "member_mapping",
+      "sha256": "b9c4d64ea648911a09225b274202c54379db6305843331ab57872071c7bbb306",
+      "source_file": "artefacts/smcubes_artefacts/member_mapping.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping_item.csv",
+      "rows_written": 87,
+      "semantic_type": "member_mapping_item",
+      "sha256": "8146bcfa968383e3caf677fd61fdeb769d56ba79ba40f21efc9f8952ab8eac44",
+      "source_file": "artefacts/smcubes_artefacts/member_mapping_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "rows_written": 21,
+      "semantic_type": "variable_mapping",
+      "sha256": "387e964680b137197a685a171d31acb5892346332048836d87230d8f6476b086",
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv",
+      "rows_written": 44,
+      "semantic_type": "variable_mapping_item",
+      "sha256": "fbdfe6193e772376eace40629e8ba695c3e01167c04b7e0115d3d55fd2a3400f",
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.input-extensions.c91",
+      "freebird.reference-definitions.c91"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.input-extensions.c91": "v1.3.0",
+    "freebird.reference-definitions.c91": "v1.3.0"
+  },
+  "description": "C91 additions composed with unchanged FINREP modules.",
+  "module_id": "freebird.semantic-integrations.c91",
+  "module_type": "semantic_integrations",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.c91"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}

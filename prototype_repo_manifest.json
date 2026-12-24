@@ -1,0 +1,34 @@
+{
+  "dependency_resolution": "recursive",
+  "modules": [
+    {
+      "module_id": "freebird.semantic-integrations.c91",
+      "path": ".",
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.input-extensions.c91",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "938b6bf1b0cb995153ac8dfc6e0fe9d6607aa8b7",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.input-extensions.c91"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.reference-definitions.c91",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "56941ddd894c7ff6d8b549897ab6607150a034bf",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.c91"
+      },
+      "version": "v1.3.0"
+    }
+  ],
+  "publication_release": "v1.3.0",
+  "root_module_id": "freebird.semantic-integrations.c91",
+  "schema_version": 2,
+  "smcubes_standard": "2.0"
+}
